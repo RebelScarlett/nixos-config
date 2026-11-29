@@ -9,6 +9,7 @@
       url = "github:noctalia-dev/noctalia-greeter";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    claude-desktop.url = "github:poeck/claude-desktop-nix-flake";
   };
 
   outputs = { self, nixpkgs, nixos-hardware, ... }@inputs: {
