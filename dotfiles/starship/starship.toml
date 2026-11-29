@@ -29,7 +29,7 @@ $cmd_duration\
 $line_break\
 $character"""
 
-palette = 'catppuccin_macchiato'
+palette = 'heartbox'
 
 [os]
 disabled = false
@@ -283,3 +283,31 @@ surface0 = "#363a4f"
 base = "#24273a"
 mantle = "#1e2030"
 crust = "#181926"
+
+[palettes.heartbox]
+rosewater = "#EDE6DE"
+flamingo = "#D47A82"
+pink = "#D47A82"
+mauve = "#5A4E9E"
+red = "#E03818"
+maroon = "#E03818"
+peach = "#E06028"
+yellow = "#D4A838"
+green = "#3D9650"
+teal = "#16A8B6"
+sky = "#16A8B6"
+sapphire = "#1E8AE8"
+blue = "#1E8AE8"
+lavender = "#5A4E9E"
+text = "#EDE6DE"
+subtext1 = "#B8C0C8"
+subtext0 = "#B8C0C8"
+overlay2 = "#6E7A8A"
+overlay1 = "#6E7A8A"
+overlay0 = "#6E7A8A"
+surface2 = "#4E1A22"
+surface1 = "#142238"
+surface0 = "#142238"
+base = "#0A1528"
+mantle = "#0A1528"
+crust = "#0A1528"
