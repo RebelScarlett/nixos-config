@@ -67,6 +67,10 @@
 
   fonts.packages = with pkgs; [
     nerd-fonts.inconsolata-lgc
+    nerd-fonts.jetbrains-mono
+    nerd-fonts.fira-code
+    nerd-fonts.caskaydia-cove
+    nerd-fonts._0xproto
   ];
 
 
