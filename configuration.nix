@@ -1,16 +1,13 @@
-# Edit this configuration file to define what should be installed on
-# your system. Help is available in the configuration.nix(5) man page, on
-# https://search.nixos.org/options and in the NixOS manual (`nixos-help`).
-
 { config, pkgs, ... }:
 
 {
   imports =
-    [ # Include the results of the hardware scan.
+    [ 
       ./hardware-configuration.nix
       ./modules/power.nix
       ./modules/bluetooth.nix
       ./modules/niri.nix
+      ./modules/apps.nix
       ./modules/login.nix
     ];
 
@@ -80,12 +77,6 @@
   xdg.portal.enable = true;
   programs.starship.enable = true;
   
-  environment.systemPackages = with pkgs; [
-  vim
-  wget
-  git
-  gh
-  ];
 
   # Some programs need SUID wrappers, can be configured further or are
   # started in user sessions.
