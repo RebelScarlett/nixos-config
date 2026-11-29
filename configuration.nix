@@ -61,7 +61,8 @@
     extraGroups = [ "networkmanager" "wheel" ];
     packages = with pkgs; [];
   };
-
+  
+  environment.sessionVariables.GTK_THEME = "Adwaita:dark";
   fonts.packages = with pkgs; [
     nerd-fonts.inconsolata-lgc
     nerd-fonts.jetbrains-mono
