@@ -69,6 +69,10 @@
     nerd-fonts.fira-code
     nerd-fonts.caskaydia-cove
     nerd-fonts._0xproto
+    liberation_ttf
+    dejavu_fonts
+    corefonts
+    ttf_bitstream_vera
   ];
 
 

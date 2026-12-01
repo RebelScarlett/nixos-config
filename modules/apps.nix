@@ -17,5 +17,10 @@
     telegram-desktop
     vscode
     tidal-hifi
+    libreoffice-qt
+    hunspell
+    hunspellDicts.en_US
+    imagemagick
+    unzip
   ]);
 }
