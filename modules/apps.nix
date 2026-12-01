@@ -8,6 +8,7 @@
 
   environment.systemPackages = [
     inputs.claude-desktop.packages.${pkgs.stdenv.hostPlatform.system}.default
+    inputs.sone.packages.${pkgs.stdenv.hostPlatform.system}.default
   ] ++ (with pkgs; [
     vim
     wget
