@@ -6,6 +6,7 @@
 
   # Performance / balanced / power-saver modes
   services.power-profiles-daemon.enable = true;
+  systemd.services.power-profiles-daemon.environment.POWER_PROFILE_DAEMON_ACTION_BLOCK = "amdgpu_panel_power";
 
   # Framework firmware updates (BIOS and other components)
   services.fwupd.enable = true;
