@@ -13,4 +13,6 @@
 
   # Hibernate
   boot.resumeDevice = "/dev/disk/by-uuid/d2c310c9-5743-47ef-9a48-4ae858e43a38";
+  services.logind.settings.Login.HandleLidSwitch = "suspend-then-hibernate";
+  systemd.sleep.settings.Sleep.HibernateDelaySec = "1h";
 }
