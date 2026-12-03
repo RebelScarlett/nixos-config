@@ -11,6 +11,7 @@
     };
     claude-desktop.url = "github:poeck/claude-desktop-nix-flake";
     sone.url = "github:RebelScarlett/sone/fix-pnpm-deps-hash";
+    stellar.url = "github:a3chron/stellar";
   };
 
   outputs = { self, nixpkgs, nixos-hardware, ... }@inputs: {
