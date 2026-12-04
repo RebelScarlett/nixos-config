@@ -10,7 +10,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     claude-desktop.url = "github:poeck/claude-desktop-nix-flake";
-    sone.url = "github:RebelScarlett/sone/fix-pnpm-deps-hash";
+    sone.url = "github:lullabyx/sone";
     stellar.url = "github:a3chron/stellar";
   };
 
