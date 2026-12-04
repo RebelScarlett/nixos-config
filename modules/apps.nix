@@ -1,10 +1,10 @@
 { pkgs, inputs, ... }:
 
 {
-  # File manager (Thunar) with network and thumbnail support
   programs.thunar.enable = true;
   services.gvfs.enable = true;
   services.tumbler.enable = true;
+  programs.steam.enable = true; 
 
   environment.systemPackages = [
     inputs.claude-desktop.packages.${pkgs.stdenv.hostPlatform.system}.default
