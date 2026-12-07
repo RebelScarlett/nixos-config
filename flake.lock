@@ -200,16 +200,15 @@
         "nixpkgs": "nixpkgs_5"
       },
       "locked": {
-        "lastModified": 1796097691,
-        "narHash": "sha256-Ouiohh1N/efFIqE1DxPfRkZj8+hncaGlQ2JupxOggIQ=",
-        "owner": "RebelScarlett",
+        "lastModified": 1796336856,
+        "narHash": "sha256-2+a355VFWOLk3aAlcG/PMx46d4CBC3fOlo4o0Pk/qdQ=",
+        "owner": "lullabyx",
         "repo": "sone",
-        "rev": "348aa9cf92856425693c53e01af25629921905e8",
+        "rev": "5a653ef2b9bd1a9730b246763b7dac5f687e8c28",
         "type": "github"
       },
       "original": {
-        "owner": "RebelScarlett",
-        "ref": "fix-pnpm-deps-hash",
+        "owner": "lullabyx",
         "repo": "sone",
         "type": "github"
       }

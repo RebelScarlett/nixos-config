@@ -17,6 +17,7 @@
     gh
     discord
     telegram-desktop
+    signal-desktop
     vscode
     tidal-hifi
     libreoffice-qt
@@ -25,5 +26,6 @@
     imagemagick
     unzip
     fastfetch
+    xwayland-satellite
   ]);
 }
