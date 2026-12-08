@@ -9,6 +9,10 @@
       url = "github:noctalia-dev/noctalia-greeter";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    zen-browser = {
+    url = "github:0xc000022070/zen-browser-flake";
+    inputs.nixpkgs.follows = "nixpkgs";
+    };
     claude-desktop.url = "github:poeck/claude-desktop-nix-flake";
     sone.url = "github:lullabyx/sone";
     stellar.url = "github:a3chron/stellar";

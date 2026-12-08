@@ -5,13 +5,16 @@
   services.gvfs.enable = true;
   services.tumbler.enable = true;
   programs.steam.enable = true; 
+  
 
   environment.systemPackages = [
     inputs.claude-desktop.packages.${pkgs.stdenv.hostPlatform.system}.default
     inputs.sone.packages.${pkgs.stdenv.hostPlatform.system}.default
     inputs.stellar.packages.${pkgs.stdenv.hostPlatform.system}.default
+    inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
   ] ++ (with pkgs; [
     vim
+    nodejs_24 
     wget
     git
     gh

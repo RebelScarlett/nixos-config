@@ -9,6 +9,7 @@
       ./modules/niri.nix
       ./modules/apps.nix
       ./modules/login.nix
+      ./modules/postgres.nix
     ];
 
   # Use the systemd-boot EFI boot loader.
