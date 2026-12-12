@@ -14,6 +14,7 @@
     inputs.zen-browser.packages.${pkgs.stdenv.hostPlatform.system}.default
   ] ++ (with pkgs; [
     vim
+    obsidian
     nodejs_24 
     wget
     git

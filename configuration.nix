@@ -9,6 +9,7 @@
       ./modules/niri.nix
       ./modules/apps.nix
       ./modules/login.nix
+      ./modules/tailscale.nix
       ./modules/postgres.nix
     ];
 
