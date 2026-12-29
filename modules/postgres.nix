@@ -1,4 +1,4 @@
-{ pkgs, ... }:
+{ pkgs, lib, ... }:
 
 {
   services.postgresql = {
@@ -11,4 +11,8 @@
       ensureClauses.createdb = true;
     }];
   };
+
+  # Installed, but don't start at boot. Start manually when needed.
+  systemd.services.postgresql.wantedBy = lib.mkForce [ ];
+
 }

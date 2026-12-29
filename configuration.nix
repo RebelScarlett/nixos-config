@@ -6,11 +6,13 @@
       ./hardware-configuration.nix
       ./modules/power.nix
       ./modules/bluetooth.nix
+      ./modules/audio.nix
       ./modules/niri.nix
       ./modules/apps.nix
       ./modules/login.nix
       ./modules/tailscale.nix
       ./modules/postgres.nix
+      ./modules/android.nix
     ];
 
   # Use the systemd-boot EFI boot loader.
@@ -74,7 +76,7 @@
     liberation_ttf
     dejavu_fonts
     corefonts
-    ttf_bitstream_vera
+    ttf-bitstream-vera
   ];
 
 
@@ -96,8 +98,7 @@
   # List services that you want to enable:
   services.fprintd.enable = true;
   services.gnome.gnome-keyring.enable = true;
-  security.pam.services.greetd.enableGnomeKeyring = true;
-  security.pam.services.greetd.fprintAuth = false;
+  security.pam.services.login.fprintAuth = false;
   # Enable the OpenSSH daemon.
   # services.openssh.enable = true;
 

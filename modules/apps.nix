@@ -5,7 +5,7 @@
   services.gvfs.enable = true;
   services.tumbler.enable = true;
   programs.steam.enable = true; 
-  
+  programs.nix-ld.enable = true;
 
   environment.systemPackages = [
     inputs.claude-desktop.packages.${pkgs.stdenv.hostPlatform.system}.default
@@ -15,6 +15,8 @@
   ] ++ (with pkgs; [
     vim
     obsidian
+    python3
+    jq
     nodejs_24 
     wget
     git
@@ -23,7 +25,6 @@
     telegram-desktop
     signal-desktop
     vscode
-    tidal-hifi
     libreoffice-qt
     hunspell
     hunspellDicts.en_US
